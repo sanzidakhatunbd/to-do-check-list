@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,21 +8,40 @@
     <link rel="shortcut icon" href="./images/check.png" type="image/x-icon">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-    <section>
-         <div class="flex flex-col justify-center items-center min-h-screen">
-    <div class="flex items-center w-75 gap-3 p-5">
-        <p class="text-3xl font-bold">To-Do List</p>
-        <img src="./images/to-do.png" alt="a to-do checklist image" class="w-10">
-    </div>
-    <div class="relative w-75">
-    <input type="text" placeholder="Add Your Task" class="border border-orange-500 rounded-full px-5 w-full py-3 pr-20 focus:outline-none focus:ring-0">
-    <button class="border border-orange-500 rounded-full text-white px-7 py-3 absolute right-0 top-1/2 -translate-y-1/2 bg-orange-500 hover:cursor-pointer">Add</button>
-</div>
-</div>
-    </section>
 
+<body>
+    <section class="flex flex-col justify-center items-center min-h-screen bg-orange-50">
+        <div class="rounded-lg p-6 bg-white border-orange-100 border w-[40vw]">
+            <div class="flex items-center w-full gap-3">
+                <p class="text-3xl font-bold">▪️To-Do List</p>
+                <img src="./images/to-do.png" alt="a to-do checklist image" class="w-10">
+            </div>
+            <div class="relative w-full py-3">
+                <input type="text" placeholder="Add Your Task"
+                    class="border border-orange-500 rounded-full px-5 w-full py-3 pr-20 focus:outline-none focus:ring-0">
+                <button
+                    class="border border-orange-500 rounded-full text-white px-9 py-3 absolute right-0 top-1/2 -translate-y-1/2 bg-orange-500 hover:cursor-pointer">Add</button>
+            </div>
+            <ul>
+                <li class="list-none text-[17px] py-3 pr-2 pl-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:w-7 before:h-7 before:rounded-full line-through before:bg-[url('./images/check.png')] before:bg-cover before:bg-center before:left-2 before:top-1/2 before:-translate-y-1/2"
+                    id="checked">
+                    Task 1
+                </li>
+
+                <li
+                    class="list-none text-[17px] py-3 pr-2 pl-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:w-7 before:h-7 before:rounded-full before:bg-[url('./images/circle.png')] before:bg-cover before:bg-center before:left-2 before:top-1/2 before:-translate-y-1/2">
+                    Task 2
+                </li>
+
+                <li
+                    class="list-none text-[17px] py-3 pr-2 pl-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:w-7 before:h-7 before:rounded-full before:bg-[url('./images/circle.png')] before:bg-cover before:bg-center before:left-2 before:top-1/2 before:-translate-y-1/2">
+                    Task 3
+                </li>
+            </ul>
+        </div>
+    </section>
 
     <script src="./script.js"></script>
 </body>
+
 </html>
