@@ -17,12 +17,12 @@
                 <img src="./images/to-do.png" alt="a to-do checklist image" class="w-10">
             </div>
             <div class="relative w-full py-3">
-                <input type="text" placeholder="Add Your Task"
+                <input type="text" id="input-box" placeholder="Add Your Task"
                     class="border border-orange-500 rounded-full px-5 w-full py-3 pr-20 focus:outline-none focus:ring-0">
-                <button
+                <button onclick="addTask()"
                     class="border border-orange-500 rounded-full text-white px-9 py-3 absolute right-0 top-1/2 -translate-y-1/2 bg-orange-500 hover:cursor-pointer">Add</button>
             </div>
-            <ul>
+            <ul id="list-container">
                 <li class="list-none text-[17px] py-3 pr-2 pl-[50px] select-none cursor-pointer relative before:content-[''] before:absolute before:w-7 before:h-7 before:rounded-full line-through before:bg-[url('./images/check.png')] before:bg-cover before:bg-center before:left-2 before:top-1/2 before:-translate-y-1/2"
                     id="checked">
                     Task 1
