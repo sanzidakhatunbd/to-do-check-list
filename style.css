@@ -10,4 +10,36 @@
         transform: translateY(110vh) rotate(360deg);
         opacity: 0;
     }
-}
+};
+
+#list-container li{
+    list-style: none;
+    font-size: 88px;
+    color: red;
+    padding: 12px 8px 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+};
+
+
+ #list-container li::before {
+    content: '';
+    position: absolute;
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-image: url('./images/circle.png');
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+    };
+    #list-container li.checked {
+        text-decoration: line-through;
+    };
+    #list-container li.checked::before {
+        background-image: url('./images/check.png');
+        background-size: cover;
+    background-position: center;
+    };
