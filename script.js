@@ -68,7 +68,7 @@ function addTask() {
     }
 
     const li = document.createElement("li");
-    li.className = liClass;
+    // li.className = liClass;
     li.textContent = text;
 
     const span = document.createElement("span");
@@ -81,9 +81,9 @@ function addTask() {
 }
 
 // Enter chaple-o task add hobe
-inputBox.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") addTask();
-});
+// inputBox.addEventListener("keydown", (e) => {
+//     if (e.key === "Enter") addTask();
+// });
 
 // Click handle: li te click korle check/uncheck, × e click korle delete
 listContainer.addEventListener("click", (e) => {
