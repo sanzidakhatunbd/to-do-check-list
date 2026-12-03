@@ -38,7 +38,7 @@
 
 
 #list-container li.checked {
-    color: orange ;
+    color: gray;
     text-decoration: line-through;
 }
 
